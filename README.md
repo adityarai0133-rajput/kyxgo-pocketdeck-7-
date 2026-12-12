@@ -16,11 +16,12 @@ The goal of **Kyxgo PocketDeck 7** is to put a compact Linux/terminal setup and 
   - `LED1` on `GPIO24` (Physical Pin 18, with current-limiting resistor)
   - `LED2` on `GPIO25` (Physical Pin 22, with current-limiting resistor)
 
-Wiring layout reference: `wiring/pocketdeck-wiring.png`
+Wiring layout reference: `wiring/pocketdeck-wiring.png`  
+Original board layout: `wiring/original-board-layout.png`
 
 ## Enclosure (3D Design)
 
-The enclosure is designed to house the Raspberry Pi 5, the 7-inch display, and the button/LED controls with accessible ports and mounting clearance. CAD / printable files are stored alongside the project files as they are finalized.
+The enclosure is designed to house the Raspberry Pi 5, the 7-inch display, and the button/LED controls with accessible ports and mounting clearance. CAD / printable files will be added under `manufacturing/` as they are finalized.
 
 ## Firmware
 
@@ -31,12 +32,3 @@ The hardware control script is in `pocketdeck_hat.py`. It listens for button pre
 ```bash
 pip install gpiozero
 python3 pocketdeck_hat.py
-
-kyxgo-pocketdeck-7/
-├── README.md
-├── BOM.csv
-├── pocketdeck_hat.py
-├── wiring/
-│   └── pocketdeck-wiring.png
-└── manufacturing/
-    └── enclosure-files-here.stl
