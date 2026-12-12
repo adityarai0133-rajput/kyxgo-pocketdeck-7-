@@ -27,14 +27,17 @@ The enclosure is designed to house the Raspberry Pi 5, the 7-inch display, and t
 
 The hardware control script is in `pocketdeck_hat.py`. It listens for button presses on `GPIO17` and `GPIO27`, toggles or blinks the status LEDs on `GPIO24` and `GPIO25`, and cleans up GPIO pins on exit.
 
-### Running the Script
-
-```bash
-pip install gpiozero
-python3 pocketdeck_hat.py
 
 ## Enclosure & Fabrication Notes
 
 - **Base CAD File:** `manufacturing/pocketdeck-enclosure.stl` (base outer enclosure box).
 - **Manual Cutouts & Build Plan:** Right now, this `.stl` is a clean base enclosure so I can wrap up the design review and focus on my exams. Once my exams are over and I start physically building the project, I will make the cutouts for the 7-inch display, buttons, LEDs, ports, and ventilation manually during assembly.
 - **Orange Light / LED Note:** The third orange light is purely a showpiece/visual indicator wired directly for power/look—it has no functional or code role in the project.
+- 
+### Running the Script
+
+```bash
+pip install gpiozero
+python3 pocketdeck_hat.py
+
+
